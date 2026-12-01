@@ -17,7 +17,7 @@
 body { margin: 0; }
 h1, h2, h3, p { margin: 0; }
 a { color: inherit; }
-a:focus-visible {
+a:focus-visible, .activity-check:focus-visible {
     outline: 3px solid var(--red);
     outline-offset: 4px;
 }
@@ -42,6 +42,7 @@ a:focus-visible {
     letter-spacing: .065em;
 }
 .section-heading p { color: var(--muted); font-size: .9375rem; }
+.checklist-notice { margin-top: .75rem; color: var(--red); }
 .date-nav {
     display: flex;
     flex-wrap: wrap;
@@ -135,15 +136,15 @@ a:focus-visible {
     line-height: 1.5;
 }
 .activity + .activity { border-top: 1px solid #eae6da; }
-.activity::before {
-    content: "";
-    flex: 0 0 .3125rem;
-    height: .3125rem;
-    margin-top: .6em;
-    border-radius: 50%;
-    background: #8d634d;
+.activity-check {
+    flex: 0 0 1.25rem;
+    width: 1.25rem;
+    height: 1.25rem;
+    margin: .125rem 0 0;
+    accent-color: var(--ink);
+    cursor: pointer;
 }
-.activity-text { flex: 1; min-width: 0; overflow-wrap: anywhere; }
+.activity-text { flex: 1; min-width: 0; overflow-wrap: anywhere; cursor: pointer; }
 .activity-time { margin-inline-end: .18em; font-weight: 750; font-variant-numeric: tabular-nums; }
 .map-link {
     display: inline-grid;

@@ -10,6 +10,7 @@
     />
     <title>日本旅行行程手冊</title>
     <link rel="stylesheet" href="./styles.css" />
+    <script src="./checklist.js" defer></script>
   </head>
   <body id="top">
     <main class="page-width" id="itinerary">
@@ -17,6 +18,9 @@
         <h1>日本旅行行程</h1>
         <p>2026 年 12 月 18–20 日・日本當地時間</p>
       </header>
+      <p class="checklist-notice" id="checklist-notice" role="status" hidden>
+        瀏覽器目前無法儲存勾選紀錄。
+      </p>
       <nav class="date-nav" aria-label="依日期跳到行程">
         <a href="#day-2026-12-18">12/18 <span>星期五</span></a>
         <a href="#day-2026-12-19">12/19 <span>星期六</span></a>
@@ -38,16 +42,20 @@
             </header>
             <ul class="activities">
               <li class="activity">
-                <span class="activity-text">抵達機場</span>
+                <input class="activity-check" type="checkbox" id="check-1218-airport" />
+                <label class="activity-text" for="check-1218-airport">抵達機場</label>
               </li>
               <li class="activity">
-                <span class="activity-text">包車去飯店</span>
+                <input class="activity-check" type="checkbox" id="check-1218-hotel-transfer" />
+                <label class="activity-text" for="check-1218-hotel-transfer">包車去飯店</label>
               </li>
               <li class="activity">
-                <span class="activity-text">寄放行李</span>
+                <input class="activity-check" type="checkbox" id="check-1218-luggage" />
+                <label class="activity-text" for="check-1218-luggage">寄放行李</label>
               </li>
               <li class="activity">
-                <span class="activity-text">走路去今宮戎神社</span>
+                <input class="activity-check" type="checkbox" id="check-1218-imamiya-ebisu" />
+                <label class="activity-text" for="check-1218-imamiya-ebisu">走路去今宮戎神社</label>
                 <a
                   class="map-link"
                   href="https://maps.app.goo.gl/TCzu2wsXxTMcMCMv5"
@@ -56,7 +64,8 @@
                 >
               </li>
               <li class="activity">
-                <span class="activity-text">走路去難波八阪神社</span>
+                <input class="activity-check" type="checkbox" id="check-1218-namba-yasaka" />
+                <label class="activity-text" for="check-1218-namba-yasaka">走路去難波八阪神社</label>
                 <a
                   class="map-link"
                   href="https://maps.app.goo.gl/NFj5zZN8fCFkdQ8u8"
@@ -65,7 +74,8 @@
                 >
               </li>
               <li class="activity">
-                <span class="activity-text">走路去高島屋吃咖哩飯</span>
+                <input class="activity-check" type="checkbox" id="check-1218-curry" />
+                <label class="activity-text" for="check-1218-curry">走路去高島屋吃咖哩飯</label>
                 <a
                   class="map-link"
                   href="https://maps.app.goo.gl/G7gzstmNfhYo7ruM8"
@@ -82,7 +92,8 @@
             </header>
             <ul class="activities">
               <li class="activity">
-                <span class="activity-text">逛難波city的workman</span>
+                <input class="activity-check" type="checkbox" id="check-1218-workman" />
+                <label class="activity-text" for="check-1218-workman">逛難波city的workman</label>
                 <a
                   class="map-link"
                   href="https://maps.app.goo.gl/4xFiuYKNuPgWECYq6"
@@ -91,7 +102,8 @@
                 >
               </li>
               <li class="activity">
-                <span class="activity-text">難波地下街銀古護膝(B24通道旁)</span>
+                <input class="activity-check" type="checkbox" id="check-1218-knee-support" />
+                <label class="activity-text" for="check-1218-knee-support">難波地下街銀古護膝(B24通道旁)</label>
                 <a
                   class="map-link"
                   href="https://maps.app.goo.gl/WhNyQnBBr2sLbwjXA"
@@ -100,7 +112,8 @@
                 >
               </li>
               <li class="activity">
-                <span class="activity-text">難波地下街3coins</span>
+                <input class="activity-check" type="checkbox" id="check-1218-3coins" />
+                <label class="activity-text" for="check-1218-3coins">難波地下街3coins</label>
                 <a
                   class="map-link"
                   href="https://maps.app.goo.gl/pyD9oc1fAsWKHEje8"
@@ -109,11 +122,13 @@
                 >
               </li>
               <li class="activity">
-                <span class="activity-text">從難波坐車到梅田</span>
+                <input class="activity-check" type="checkbox" id="check-1218-umeda-train" />
+                <label class="activity-text" for="check-1218-umeda-train">從難波坐車到梅田</label>
               </li>
               <li class="activity">
-                <span class="activity-text"
-                  >無印良品旗艦店 Grand Front Osaka店</span
+                <input class="activity-check" type="checkbox" id="check-1218-muji" />
+                <label class="activity-text" for="check-1218-muji"
+                  >無印良品旗艦店 Grand Front Osaka店</label
                 >
                 <a
                   class="map-link"
@@ -123,7 +138,8 @@
                 >
               </li>
               <li class="activity">
-                <span class="activity-text">UNIQLO旗艦店</span>
+                <input class="activity-check" type="checkbox" id="check-1218-uniqlo" />
+                <label class="activity-text" for="check-1218-uniqlo">UNIQLO旗艦店</label>
                 <a
                   class="map-link"
                   href="https://maps.app.goo.gl/qrY3qyFoLmXr1AHXA"
@@ -132,7 +148,8 @@
                 >
               </li>
               <li class="activity">
-                <span class="activity-text">宜得利梅田店</span>
+                <input class="activity-check" type="checkbox" id="check-1218-nitori" />
+                <label class="activity-text" for="check-1218-nitori">宜得利梅田店</label>
                 <a
                   class="map-link"
                   href="https://maps.app.goo.gl/mkHWHMwhxbSaE2bbA"
@@ -141,11 +158,42 @@
                 >
               </li>
               <li class="activity">
-                <span class="activity-text">harbs外帶店</span>
+                <input class="activity-check" type="checkbox" id="check-1218-harbs" />
+                <label class="activity-text" for="check-1218-harbs">harbs外帶店</label>
                 <a
                   class="map-link"
                   href="https://maps.app.goo.gl/iXMXCie3Nqbsmyuu7"
                   aria-label="HARBS 外帶店地圖"
+                  >地圖</a
+                >
+              </li>
+              <li class="activity">
+                <input class="activity-check" type="checkbox" id="check-1218-grand-calbee" />
+                <label class="activity-text" for="check-1218-grand-calbee">GRAND Calbee 阪急梅田B1F店</label>
+                <a
+                  class="map-link"
+                  href="https://maps.app.goo.gl/R5mb8NMpnRFQpE6WA"
+                  aria-label="GRAND Calbee 阪急梅田B1F店地圖"
+                  >地圖</a
+                >
+              </li>
+              <li class="activity">
+                <input class="activity-check" type="checkbox" id="check-1218-drooly" />
+                <label class="activity-text" for="check-1218-drooly">DROOLY 阪神梅田本店</label>
+                <a
+                  class="map-link"
+                  href="https://maps.app.goo.gl/yFTfZCKp6JkqGkNb7"
+                  aria-label="DROOLY 阪神梅田本店"
+                  >地圖</a
+                >
+              </li>
+              <li class="activity">
+                <input class="activity-check" type="checkbox" id="check-1218-brulee-merize" />
+                <label class="activity-text" for="check-1218-brulee-merize">BRULEE MERIZE 阪神梅田本店</label>
+                <a
+                  class="map-link"
+                  href="https://maps.app.goo.gl/N4NCWbFiyfxKswEz8"
+                  aria-label="BRULEE MERIZE 阪神梅田本店"
                   >地圖</a
                 >
               </li>
@@ -158,7 +206,8 @@
             </header>
             <ul class="activities">
               <li class="activity">
-                <span class="activity-text">晚餐牛舌吉次</span>
+                <input class="activity-check" type="checkbox" id="check-1218-yoshiji" />
+                <label class="activity-text" for="check-1218-yoshiji">晚餐牛舌吉次</label>
                 <a
                   class="map-link"
                   href="https://maps.app.goo.gl/b9xKUhvxFZYXchZS9"
@@ -167,10 +216,12 @@
                 >
               </li>
               <li class="activity">
-                <span class="activity-text">回飯店卸貨</span>
+                <input class="activity-check" type="checkbox" id="check-1218-hotel-dropoff" />
+                <label class="activity-text" for="check-1218-hotel-dropoff">回飯店卸貨</label>
               </li>
               <li class="activity">
-                <span class="activity-text">搭車去巨蛋站逛AEON</span>
+                <input class="activity-check" type="checkbox" id="check-1218-aeon" />
+                <label class="activity-text" for="check-1218-aeon">搭車去巨蛋站逛AEON</label>
                 <a
                   class="map-link"
                   href="https://maps.app.goo.gl/WmPQ1fTzuqFKUBeK6"
@@ -179,7 +230,8 @@
                 >
               </li>
               <li class="activity">
-                <span class="activity-text">買不夠回來路上還有一間LIFE</span>
+                <input class="activity-check" type="checkbox" id="check-1218-life" />
+                <label class="activity-text" for="check-1218-life">買不夠回來路上還有一間LIFE</label>
                 <a
                   class="map-link"
                   href="https://maps.app.goo.gl/NQo4RmLuGj9m2ukk6"
@@ -188,7 +240,8 @@
                 >
               </li>
               <li class="activity">
-                <span class="activity-text">自由活動</span>
+                <input class="activity-check" type="checkbox" id="check-1218-free-time" />
+                <label class="activity-text" for="check-1218-free-time">自由活動</label>
               </li>
             </ul>
           </section>
@@ -210,12 +263,14 @@
             </header>
             <ul class="activities">
               <li class="activity">
-                <span class="activity-text"
-                  >到難波換車去箕面萱野站 9:30~10:00抵達</span
+                <input class="activity-check" type="checkbox" id="check-1219-minoh-kayano" />
+                <label class="activity-text" for="check-1219-minoh-kayano"
+                  >到難波換車去箕面萱野站 9:30~10:00抵達</label
                 >
               </li>
               <li class="activity">
-                <span class="activity-text">逛超市</span>
+                <input class="activity-check" type="checkbox" id="check-1219-supermarket" />
+                <label class="activity-text" for="check-1219-supermarket">逛超市</label>
                 <a
                   class="map-link"
                   href="https://maps.app.goo.gl/EeGE8akD3icxsv5m6"
@@ -224,7 +279,8 @@
                 >
               </li>
               <li class="activity">
-                <span class="activity-text">午餐吃沾麵</span>
+                <input class="activity-check" type="checkbox" id="check-1219-tsukemen" />
+                <label class="activity-text" for="check-1219-tsukemen">午餐吃沾麵</label>
                 <a
                   class="map-link"
                   href="https://maps.app.goo.gl/x8iTP6U3Vn95d9FXA"
@@ -241,15 +297,18 @@
             </header>
             <ul class="activities">
               <li class="activity">
-                <span class="activity-text">逛勝尾寺</span>
+                <input class="activity-check" type="checkbox" id="check-1219-katsuoji" />
+                <label class="activity-text" for="check-1219-katsuoji">逛勝尾寺</label>
               </li>
               <li class="activity">
-                <span class="activity-text">逛瀑布</span>
+                <input class="activity-check" type="checkbox" id="check-1219-waterfall" />
+                <label class="activity-text" for="check-1219-waterfall">逛瀑布</label>
               </li>
               <li class="activity">
-                <span class="activity-text"
+                <input class="activity-check" type="checkbox" id="check-1219-return-train" />
+                <label class="activity-text" for="check-1219-return-train"
                   ><time class="activity-time" datetime="17:00">17:00</time
-                  >前從箕面站出發回心齋橋(有提早可以在梅田逛一下)</span
+                  >前從箕面站出發回心齋橋(有提早可以在梅田逛一下)</label
                 >
               </li>
             </ul>
@@ -261,15 +320,17 @@
             </header>
             <ul class="activities">
               <li class="activity">
-                <span class="activity-text"
+                <input class="activity-check" type="checkbox" id="check-1219-cruise" />
+                <label class="activity-text" for="check-1219-cruise"
                   ><time class="activity-time" datetime="18:30">18:30</time
-                  >心齋橋坐觀光船</span
+                  >心齋橋坐觀光船</label
                 >
               </li>
               <li class="activity">
-                <span class="activity-text"
+                <input class="activity-check" type="checkbox" id="check-1219-crab-dinner" />
+                <label class="activity-text" for="check-1219-crab-dinner"
                   ><time class="activity-time" datetime="19:30">19:30</time
-                  >心齋橋吃螃蟹 道頓堀本店</span
+                  >心齋橋吃螃蟹 道頓堀本店</label
                 >
                 <a
                   class="map-link"
@@ -279,10 +340,12 @@
                 >
               </li>
               <li class="activity">
-                <span class="activity-text">逛心齋橋、道頓堀、逛藥妝</span>
+                <input class="activity-check" type="checkbox" id="check-1219-shopping" />
+                <label class="activity-text" for="check-1219-shopping">逛心齋橋、道頓堀、逛藥妝</label>
               </li>
               <li class="activity">
-                <span class="activity-text">自由活動</span>
+                <input class="activity-check" type="checkbox" id="check-1219-free-time" />
+                <label class="activity-text" for="check-1219-free-time">自由活動</label>
               </li>
             </ul>
           </section>
@@ -304,7 +367,8 @@
             </header>
             <ul class="activities">
               <li class="activity">
-                <span class="activity-text">和歌山</span>
+                <input class="activity-check" type="checkbox" id="check-1220-wakayama-morning" />
+                <label class="activity-text" for="check-1220-wakayama-morning">和歌山</label>
               </li>
             </ul>
           </section>
@@ -315,7 +379,8 @@
             </header>
             <ul class="activities">
               <li class="activity">
-                <span class="activity-text">和歌山</span>
+                <input class="activity-check" type="checkbox" id="check-1220-wakayama-afternoon" />
+                <label class="activity-text" for="check-1220-wakayama-afternoon">和歌山</label>
               </li>
             </ul>
           </section>
@@ -326,7 +391,8 @@
             </header>
             <ul class="activities">
               <li class="activity">
-                <span class="activity-text">和歌山</span>
+                <input class="activity-check" type="checkbox" id="check-1220-wakayama-evening" />
+                <label class="activity-text" for="check-1220-wakayama-evening">和歌山</label>
               </li>
             </ul>
           </section>
